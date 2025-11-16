@@ -4,29 +4,7 @@ Curso: Programação Python SENAC RJ
  Atividade Prática: Sistema de Controle de Notas
 '''
 
-def ler_notas():
-    notas = []
-    for i in range(3):
-        nota = float(input(f'Digite a {i + 1}ª nota: '))
-        notas.append(nota)
-    return notas
-
-def calcular_media(notas):
-    media = sum(notas) / len(notas)
-    return media
-
-def verificar_situacao(media):
-    if media >= 7:
-        situacao = 'Aprovado'
-    elif media >= 5:
-        situacao = 'Recuperação'
-    else:
-        situacao = 'Reprovado'
-    return situacao
-
-def mostrar_resultado(nome, media, situacao):
-    print(f'A média das notas de {nome} é {media:.2f}. Situação: {situacao}.')
-
+from funcoes import ler_notas, calcular_media, verificar_situacao, mostrar_resultado
 
 while True:
     nome_aluno = input('Digite o nome do aluno: ')
